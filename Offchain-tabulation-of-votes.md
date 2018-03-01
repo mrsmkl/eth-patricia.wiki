@@ -16,3 +16,6 @@ The `work` method should call the contract https://github.com/mrsmkl/eth-patrici
 To be able to upload information about Ethereum blocks into blockchain, it is convenient to have a version of geth that can be queried for merkle proofs:
 https://github.com/mrsmkl/go-ethereum. Also web3.js has to be extended to include these RPC calls:
 https://github.com/mrsmkl/web3.js.
+
+To wrap everything up, there has to be a contract that manages the votes. It can start offchain tabulation tasks and submit them to Truebit. Example of what this looks like for scrypt verification: https://github.com/mrsmkl/scrypt-interactive/blob/master/tools/contract.sol
+
