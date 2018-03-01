@@ -13,7 +13,7 @@ The checking of these instructions onchain can be done by custom judges. Simple 
 https://github.com/mrsmkl/webasm-solidity/blob/generic_custom/contracts/custom.sol.
 The `work` method should call the contract https://github.com/mrsmkl/eth-patricia/blob/master/store.sol which is used for mirroring the Ethereum blocks. The solvers and verifiers have to monitor this contract, and if required, upload data to the mirroring contract (for internal messaging, some kind of data base might be needed, this data is submitted to the custom judge using the `submitProof` method). Also the offchain interpreter needs access to this data, the simplest way to implement this are scripts that use web3.js to query the contract.
 
-To be able to upload information about Ethereum blocks into blockchain, it is convenient to have a version of geth that can be queried for merkle proofs:
+To be able to upload information about Ethereum blocks into blockchain, it is convenient to have a version of geth that can be queried via RPC to get needed merkle proofs:
 https://github.com/mrsmkl/go-ethereum. Also web3.js has to be extended to include these RPC calls:
 https://github.com/mrsmkl/web3.js.
 
