@@ -62,4 +62,8 @@ touch output.data block_inst
 -custom 204,_readAccountStorage,$HOME/patricia/getstorage.js
 ```
 
-
+Using the contract `vote.sol`, the tabulation task can be posted to Truebit. Have `app.js` from https://github.com/TrueBitFoundation/webasm-solidity running, and then use
+```
+node testDeploy.js
+```
+to see how this works.
